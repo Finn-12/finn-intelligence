@@ -1,0 +1,42 @@
+
+Headline: Retailer misses analyst expectations
+Expected: EARNINGS
+Predicted: OTHER
+
+Headline: Hackers steal customer information
+Expected: CYBERSECURITY
+Predicted: OTHER
+
+Headline: Authorities introduce new compliance requirements
+Expected: REGULATORY
+Predicted: OTHER
+
+Headline: Chief executive announces retirement
+Expected: MANAGEMENT
+Predicted: OTHER
+
+Headline: Startup unveils next-generation software
+Expected: TECHNOLOGY
+Predicted: OTHER
+
+MODEL EVALUATION
+==================================================
+Accuracy: 75.00%
+                 precision    recall  f1-score   support
+
+  CYBERSECURITY       1.00      0.50      0.67         2
+       EARNINGS       1.00      0.50      0.67         2
+   GEOPOLITICAL       1.00      1.00      1.00         2
+            IPO       1.00      1.00      1.00         2
+     MANAGEMENT       1.00      0.50      0.67         2
+MONETARY_POLICY       1.00      1.00      1.00         2
+        M_AND_A       1.00      1.00      1.00         2
+          OTHER       0.29      1.00      0.44         2
+     REGULATORY       1.00      0.50      0.67         2
+     TECHNOLOGY       1.00      0.50      0.67         2
+
+       accuracy                           0.75        20
+      macro avg       0.93      0.75      0.78        20
+   weighted avg       0.93      0.75      0.78        20
+
+Confusion matrix saved to evaluation/confusion_matrix.png

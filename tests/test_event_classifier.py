@@ -22,7 +22,7 @@ def test_normalize_text():
         ("Federal Reserve announces rate cut", "MONETARY_POLICY"),
         ("Bank suffers data breach", "CYBERSECURITY"),
         ("Government introduces AI regulation", "REGULATORY"),
-        ("US announces new trade tariffs", "OTHER"),
+        ("US announces new trade tariffs", "GEOPOLITICAL"),
         ("CEO announces resignation", "MANAGEMENT"),
         ("Company launches new AI model", "TECHNOLOGY"),
         ("Today is a beautiful day", "OTHER"),

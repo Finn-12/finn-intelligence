@@ -6,7 +6,6 @@ from collections import Counter
 
 from src.news_collector import load_articles
 from src.event_classifier import classify_article
-
 logger = logging.getLogger(__name__)
 
 OUTPUT_PATH = (
